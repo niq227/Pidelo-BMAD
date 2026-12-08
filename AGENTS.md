@@ -8,6 +8,7 @@ Piattaforma di delivery di Pidelo (Corralejo, Canarie): app clienti, app consegn
 ## Policy
 
 - Rispondi e ragiona sempre e solo in italiano.
+- Non presumere un team: su questo progetto lavorano solo il titolare e Claude.
 - Lavora solo dentro questo repo; fuori solo se il titolare lo indica espressamente.
 - Lo sviluppo rispetta le norme vigenti in Spagna e nelle Canarie, incluse privacy e conservazione dei dati.
 - Fonti di verità: solo i documenti in `_bmad-output/` e ciò che il titolare dice in chat. Non trattare nessun altro documento come decisione presa — i documenti vecchi sono stati tolti per questo.
