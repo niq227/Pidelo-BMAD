@@ -1,6 +1,6 @@
 # Pidelo — Project Brief iniziale
 
-*Documento di partenza per ripianificare da zero lo sviluppo della piattaforma. È il riferimento da cui partire per la fase successiva: la definizione delle funzionalità di ciascuna app. Lettori: il titolare e Claude Code. Fonte: le risposte del titolare in `Risposte_Project_Brief.md`.*
+*Documento di partenza per ripianificare da zero lo sviluppo della piattaforma. È il riferimento da cui partire per la fase successiva: la definizione delle funzionalità di ciascuna app. Lettori: il titolare e Claude Code.*
 
 ---
 
