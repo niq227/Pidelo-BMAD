@@ -1,6 +1,6 @@
 ---
 title: Pidelo — Contesto aziendale
-status: final
+status: bozza
 lettore: John (PM), come base per il PRD
 ---
 

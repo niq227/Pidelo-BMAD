@@ -33,5 +33,6 @@ Piattaforma di delivery di Pidelo (Corralejo, Canarie): app clienti, app consegn
 
 - Se manca un'informazione, fermati e segnala cosa manca; non inventare né presumere fatti per proseguire — è successo più volte qui.
 - Prima di produrre un deliverable verifica che esista la base che deve sostenere (idea, organizzazione, struttura); se manca, fermati e segnalalo invece di crearlo — un PRD è stato avviato senza quella base.
+- Quando valuti se una base è sufficiente, controlla il livello di dettaglio (cosa, come, dove, perché), non solo che i documenti esistano o siano marcati `final`; se è un elenco di funzioni, dillo e non saltare ai passi successivi (scelta della Beta, PRD) — è successo di nuovo dopo la regola precedente.
 
 <!-- /bmad:context -->
